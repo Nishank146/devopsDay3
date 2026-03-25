@@ -7,10 +7,18 @@ void greetUser() {
     printf("Hello, %s!\n", name);
 }
 
+void addNumbers() {
+    int a, b;
+    printf("Enter two numbers: ");
+    scanf("%d %d", &a, &b);
+    printf("Sum = %d\n", a + b);
+}
+
 void showMenu() {
     printf("\nMenu:\n");
     printf("1. Greet User\n");
-    printf("2. Exit\n");
+    printf("2. Add Numbers\n");
+    printf("3. Exit\n");
 }
 
 int main() {
@@ -25,9 +33,11 @@ int main() {
 
         if (choice == 1) {
             greetUser();
+        } else if (choice == 2) {
+            addNumbers();
         }
 
-    } while (choice != 2);
+    } while (choice != 3);
 
     return 0;
 }
